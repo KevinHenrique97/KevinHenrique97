@@ -1,21 +1,22 @@
 <h1 align="center">Kevin Henrique</h1>
 
 <p align="center">
-  <b>Desenvolvedor Fullstack</b> · São Paulo, Brasil 🇧🇷
+  <b>Desenvolvedor Full Stack</b> · São Paulo, Brasil 🇧🇷
 </p>
 <p align="center">
-  Construo plataformas enterprise: SaaS multi-tenant, APIs em Node/TypeScript com DDD,<br/>
-  front em Next.js e bancos PostgreSQL na AWS.
+  Construo aplicações web de ponta a ponta: APIs em Node.js e TypeScript,<br/>
+  telas em React e Next.js e bancos PostgreSQL.
 </p>
 
 ---
 
 ### 🚀 Sobre mim
 
-- 🧩 Foco em **backend**: APIs REST em TypeScript/Express seguindo Domain-Driven Design
-- 🖥️ **Frontend** com Next.js, React e Ant Design
-- 🗄️ **Dados**: PostgreSQL, SQL bruto, migrations versionadas
-- ☁️ **Infra**: Docker, AWS (ECS, S3, SQS, Lambda), Terraform, CI/CD com GitHub Actions
+- 🧩 **Backend**: APIs REST em TypeScript e Express, em camadas (DDD)
+- 🖥️ **Frontend**: React, Next.js e Ant Design
+- 🗄️ **Dados**: PostgreSQL, SQL e migrations versionadas
+- ☁️ **Infra**: Docker, AWS (S3, SES, Cognito, Lambda) e CI/CD com GitHub Actions
+- 🤖 **IA**: Claude Code e MCP no dia a dia
 - 📍 São Paulo
 
 ---
@@ -24,7 +25,7 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,react,nextjs&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,docker,aws,terraform,git,github&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=postgres,docker,aws,git,github&theme=dark" />
 </p>
 
 ---
