@@ -28,6 +28,10 @@
 - **Uso IA todo dia, com revisão.** Um agente planeja e revisa, outro implementa, e a decisão é minha.
 - **Aprendo construindo.** Foi assim que cheguei ao MCP, aos agentes de IA e à Unity.
 
+### Para abrir e fuçar
+
+**[esqueleto](https://github.com/KevinHenrique97/esqueleto)**: a base que uso para começar projetos web, com login, permissões, auditoria, testes, CI e servidor MCP. Cada decisão tem o motivo escrito ao lado.
+
 ### Ferramentas
 
 <p align="center">
@@ -35,7 +39,7 @@
   <img src="https://skillicons.dev/icons?i=docker,aws,githubactions,vitest,py,cs,unity&theme=dark" alt="Docker, AWS, GitHub Actions, Vitest, Python, C# e Unity" />
 </p>
 
-<p align="center"><sub>Boa parte do meu código fica em repositórios privados, do trabalho e do jogo.</sub></p>
+<p align="center"><sub>O resto do meu código fica quase todo em repositórios privados, do trabalho e do jogo.</sub></p>
 
 ---
 
