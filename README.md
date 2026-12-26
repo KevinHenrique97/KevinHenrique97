@@ -31,8 +31,20 @@
 ### Ferramentas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,postgres&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Node.js, Express e PostgreSQL" /><br/>
-  <img src="https://skillicons.dev/icons?i=docker,aws,githubactions,vitest,py,cs,unity&theme=dark" alt="Docker, AWS, GitHub Actions, Vitest, Python, C# e Unity" />
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" title="TypeScript" alt="TypeScript" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" title="JavaScript" alt="JavaScript" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" title="React" alt="React" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" title="Next.js" alt="Next.js" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" title="Node.js" alt="Node.js" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=express&theme=dark" title="Express" alt="Express" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" title="PostgreSQL" alt="PostgreSQL" width="48" height="48" /><br/>
+  <img src="https://skillicons.dev/icons?i=docker&theme=dark" title="Docker" alt="Docker" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=aws&theme=dark" title="AWS" alt="AWS" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" title="GitHub Actions" alt="GitHub Actions" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=vitest&theme=dark" title="Vitest" alt="Vitest" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=py&theme=dark" title="Python" alt="Python" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=cs&theme=dark" title="C#" alt="C#" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=unity&theme=dark" title="Unity" alt="Unity" width="48" height="48" />
 </p>
 
 <p align="center"><sub>Boa parte do meu código fica em repositórios privados, do trabalho e do jogo.</sub></p>
