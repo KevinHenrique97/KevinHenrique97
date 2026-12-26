@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://claude.ai/artifact/9unLYp1Snd2PavYb2ffksA"><img src="https://img.shields.io/badge/Portf%C3%B3lio-tente_quebrar_a_agenda-E88D72?style=for-the-badge&labelColor=1F3A44" alt="Portfólio" /></a>
-  <a href="https://www.linkedin.com/in/kevinhenriqueleonardi"><img src="https://img.shields.io/badge/LinkedIn-vamos_conversar-4F8A8B?style=for-the-badge&labelColor=1F3A44" alt="LinkedIn" /></a>
+  <a href="https://claude.ai/artifact/9unLYp1Snd2PavYb2ffksA"><img src="https://img.shields.io/badge/Ver_portf%C3%B3lio-E07A5F?style=for-the-badge" alt="Ver portfólio" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/kevinhenriqueleonardi"><img src="https://img.shields.io/badge/LinkedIn-3D7A7C?style=for-the-badge" alt="LinkedIn" /></a>
 </p>
 
 ### O que tem nessa mesa
