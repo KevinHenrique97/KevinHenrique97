@@ -46,7 +46,7 @@ Uso IA todo dia para planejar e implementar, mas quem revisa e decide sou eu.
   <img src="https://skillicons.dev/icons?i=unity&theme=dark" title="Unity" alt="Unity" width="40" height="40" />
 </p>
 
-<p align="center"><sub>Boa parte do meu código fica em repositórios privados, do trabalho e do jogo.</sub></p>
+<p align="center"><sub>Boa parte do meu código fica em repositórios privados, seja do trabalho, de projetos pessoais ou do jogo que estou desenvolvendo.</sub></p>
 
 ---
 
