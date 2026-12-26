@@ -14,9 +14,10 @@
   <a href="https://www.linkedin.com/in/kevinhenriqueleonardi"><img src="https://img.shields.io/badge/LinkedIn-3D7A7C?style=for-the-badge" alt="LinkedIn" /></a>
 </p>
 
-### ⚔️ Missão paralela
+### ⚔️ Missões paralelas
 
-👾 **Faço um jogo** de ação em 2D, em Unity e C#. Por enquanto, o dragão está ganhando.
+- 👾 **Um jogo** de ação em 2D, em Unity e C#. Por enquanto, o dragão está ganhando.
+- 💻 **Um web app** para uso próprio.
 
 ### 🛡️ Como eu trabalho
 
